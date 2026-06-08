@@ -1,0 +1,22 @@
+# Model weights & activations
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+# Archives & media
+*.tar.gz
+*.zip
+*.mp4
+*.wav
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+# Logs
+*.log
+# OS
+.DS_Store
